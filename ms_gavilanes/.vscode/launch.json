@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-MsGavilanesApplication<ms_gavilanes>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.examen.gavilanes.MsGavilanesApplication",
+            "projectName": "ms_gavilanes",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

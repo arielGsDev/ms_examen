@@ -1,0 +1,12 @@
+{
+  "folders": [
+    { "path": "../service-registry" },
+    { "path": "../config-server" },
+    { "path": "../gateway-server" },
+    { "path": "../ms_ariel" },
+    { "path": "../ms_gavilanes" }
+  ],
+  "settings": {
+    "java.compile.nullAnalysis.mode": "automatic"
+  }
+}
